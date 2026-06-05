@@ -1,0 +1,9 @@
+<main>
+  @if (!loggedIn()) {
+    <app-login-screen (clickLogin)="clickLogin()" (updateAccessToken)="setAccessToken($event)"></app-login-screen>
+  } @else {
+    <app-main-page [loggedInUUID]="loggedInUUID()" [accessToken]="accessToken()" (clickLogout)="clickLogout()"></app-main-page>
+  }
+  <router-outlet></router-outlet>
+</main>
+

@@ -1,0 +1,17 @@
+profile details display
+profile details edit
+follow
+block
+mute
+post video
+post click
+replies idfk?
+
+posts:
+ - profile
+ - hashtag
+ - thread ?
+
+responsiveness
+exceptions
+console

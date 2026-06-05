@@ -1,0 +1,37 @@
+services:
+  xitter-frontend-dev:
+    build:
+      context: ./xitter-frontend
+      dockerfile: Dockerfile.dev
+    ports:
+      - "4200:4200"
+    develop:
+      watch:
+        - action: sync
+          path: ./xitter-frontend
+          target: /app
+          ignore:
+            - node_modules
+  api:
+    build: ./xitter-backend
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    environment:
+      DB_HOST: db
+    depends_on:
+      - db
+    volumes:
+      - ${UPLOADS_PATH}:/opt/app/uploads
+  db:
+    image: postgres
+    restart: always
+    ports:
+      - "5432:5432"
+    env_file:
+      - .env
+    volumes:
+      - pgdata:/var/lib/postgresql
+volumes:
+  pgdata:

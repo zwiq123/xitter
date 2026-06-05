@@ -1,0 +1,11 @@
+import { Routes } from '@angular/router';
+import { ResetPasswordPage } from './reset-password-page/reset-password-page';
+import { LoginScreen } from './login-screen/login-screen';
+import { MainPage } from './main-page/main-page';
+
+export const routes: Routes = [
+    {
+        path: "reset",
+        component: ResetPasswordPage
+    },
+];

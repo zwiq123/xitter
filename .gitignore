@@ -1,0 +1,101 @@
+# compiled output
+/xitter-backend/dist
+/xitter-backend/node_modules
+/xitter-backend/build
+
+# Logs
+/xitter-backend/logs
+/xitter-backend/*.log
+/xitter-backend/npm-debug.log*
+/xitter-backend/pnpm-debug.log*
+/xitter-backend/yarn-debug.log*
+/xitter-backend/yarn-error.log*
+/xitter-backend/lerna-debug.log*
+
+# OS
+/xitter-backend/.DS_Store
+
+# Tests
+/xitter-backend/coverage
+/xitter-backend/.nyc_output
+
+# IDEs and editors
+/xitter-backend/.idea
+/xitter-backend/.project
+/xitter-backend/.classpath
+/xitter-backend/.c9/
+/xitter-backend/*.launch
+/xitter-backend/.settings/
+/xitter-backend/*.sublime-workspace
+
+# IDE - VSCode
+/xitter-backend/.vscode/*
+/xitter-backend/!.vscode/settings.json
+/xitter-backend/!.vscode/tasks.json
+/xitter-backend/!.vscode/launch.json
+/xitter-backend/!.vscode/extensions.json
+
+# dotenv environment variable files
+/xitter-backend/.env
+/xitter-backend/.env.development.local
+/xitter-backend/.env.test.local
+/xitter-backend/.env.production.local
+/xitter-backend/.env.local
+
+# temp directory
+/xitter-backend/.temp
+/xitter-backend/.tmp
+
+# Runtime data
+/xitter-backend/pids
+/xitter-backend/*.pid
+/xitter-backend/*.seed
+/xitter-backend/*.pid.lock
+
+# Diagnostic reports (https://nodejs.org/api/report.html)
+/xitter-backend/report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# See https://docs.github.com/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
+
+# Compiled output
+/xitter-frontend/dist
+/xitter-frontend/tmp
+/xitter-frontend/out-tsc
+/xitter-frontend/bazel-out
+
+# Node
+/xitter-frontend/node_modules
+/xitter-frontend/npm-debug.log
+/xitter-frontend/yarn-error.log
+
+# IDEs and editors
+/xitter-frontend/.idea/
+/xitter-frontend/.project
+/xitter-frontend/.classpath
+/xitter-frontend/.c9/
+/xitter-frontend/*.launch
+/xitter-frontend/.settings/
+/xitter-frontend/*.sublime-workspace
+
+# Visual Studio Code
+/xitter-frontend/.vscode/*
+/xitter-frontend/!.vscode/settings.json
+/xitter-frontend/!.vscode/tasks.json
+/xitter-frontend/!.vscode/launch.json
+/xitter-frontend/!.vscode/extensions.json
+/xitter-frontend/!.vscode/mcp.json
+/xitter-frontend/.history/*
+
+# Miscellaneous
+/xitter-frontend/.angular/cache
+/xitter-frontend/.sass-cache/
+/xitter-frontend/connect.lock
+/xitter-frontend/coverage
+/xitter-frontend/libpeerconnection.log
+/xitter-frontend/testem.log
+/xitter-frontend//typings
+/xitter-frontend/__screenshots__/
+
+# System files
+/xitter-frontend/.DS_Store
+/xitter-frontend/Thumbs.db

@@ -1,0 +1,166 @@
+@media only screen and (max-width: 1148px) {
+    #profilename {
+        display: none !important;
+    }
+
+    #profile-rightside {
+        position: absolute;
+        z-index: 0;
+        transition: top 0.2s;
+    }
+
+    #profile img {
+        z-index: 1;
+    }
+
+    #profile{
+        width: 40px;
+    }
+
+    #right-box {
+        width: 64px;
+    }
+
+    #main-box {
+        padding-left: 80px;
+    }
+}
+
+@media only screen and (min-width: 1149px) {
+    #profile, #right-box {
+        width: 235px;
+    }
+
+    #main-box {
+        padding-left: 275px;
+    }
+}
+
+#main-box {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 1116px;
+    min-height: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    position: relative;
+}
+
+#left-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8px;
+    position: fixed;
+    height: 100vh;
+    position-anchor: --center-box;
+    right: anchor(left);
+    top: 0;
+}
+
+#right-box {
+    padding: 0 8px;
+}
+
+header {
+    padding: 2px 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+header button {
+    background: transparent;
+    border: none;
+    outline: none;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    cursor: pointer;
+    user-select: none;
+}
+
+#profile {
+    justify-self: flex-end;
+    height: 40px;
+    border-radius: 9999px;
+    padding: 12px;
+    transition: 0.2s;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: rgb(231, 233, 234);
+    margin: 12px 0;
+    position: relative;
+}
+
+#profile img {
+    border-radius: 50%;
+    user-select: none;
+}
+
+#profile:hover, header button:hover {
+    background-color: rgba(231, 233, 234, 0.1);
+}
+
+#profilename {
+    display: flex;
+    flex-direction: column;
+}
+
+#profile #profile-rightside {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex: 1;
+}
+
+#profile #profile-rightside button {
+    width: 40px;
+    height: 40px;
+    border: none;
+    background: transparent;
+    outline: none;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#profile #profile-rightside button:hover {
+    background-color: rgba(231, 233, 234, 0.1);
+}
+
+#profile #tag {
+    color: rgb(113, 118, 123);
+    font-family: TwitterChirp, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+#center-box {
+    /* background-color: rgb(11, 11, 11); */
+    anchor-name: --center-box;
+    min-height: 100%;
+    height: fit-content;
+    width: 100%;
+    max-width: 566px;
+    display: flex;
+    flex-direction: column;
+    border-width: 0 1px;
+    border-color: rgb(47, 51, 54);
+    border-style: solid;
+}
+
+.end-of-posts {
+    text-align: center;
+    padding: 20px;
+    color: rgb(113, 118, 123);
+    font-family: TwitterChirp, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
