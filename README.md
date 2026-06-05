@@ -14,4 +14,4 @@ The project should (keyword - should) start by running:
 docker compose up
 ```
 
-For extra questions visit either the frontend or the backend repository. The readmes there should answer them.
+If you have extra questions, visit either the frontend or the backend repository. The readmes there should answer them.
